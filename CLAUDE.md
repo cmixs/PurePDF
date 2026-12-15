@@ -19,5 +19,6 @@
 
 ## 已實作工具
 - 合併 PDF（`MergeTool`）
+- 分割 PDF（`SplitTool`）：選 1 個 PDF，輸入頁碼範圍（如 `1-3, 5`，解析於 `PageRanges`），以 `PdfSplitter` 擷取成新 PDF
 
 **每次新增功能，必須同步更新本檔的「已實作工具」與相關章節。**
