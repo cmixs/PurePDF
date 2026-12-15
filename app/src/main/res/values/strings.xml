@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PurePDF</string>
+    <string name="home_title">PurePDF</string>
+    <string name="back">Back</string>
+    <string name="processing">Processing…</string>
+    <string name="tool_merge_title">Merge PDF</string>
+    <string name="tool_merge_desc">Combine multiple PDFs into one</string>
+    <string name="merge_add_files">Add PDFs</string>
+    <string name="merge_empty_hint">Pick at least two PDF files to merge. Use the arrows to reorder.</string>
+    <string name="merge_action">Merge &amp; save</string>
+    <string name="merge_move_up">Move up</string>
+    <string name="merge_move_down">Move down</string>
+    <string name="merge_remove">Remove</string>
+    <string name="merge_success">Merged PDF saved</string>
+    <string name="merge_failed">Merge failed: %1$s</string>
+    <string name="merge_default_name">merged.pdf</string>
+    <string name="tool_split_title">Split PDF</string>
+    <string name="tool_split_desc">Extract chosen pages into a new PDF</string>
+    <string name="split_pick_file">Choose PDF</string>
+    <string name="split_empty_hint">Pick a PDF, then enter the pages to keep, e.g. 1-3, 5.</string>
+    <string name="split_file_info">%1$s · %2$d pages</string>
+    <string name="split_range_label">Page range</string>
+    <string name="split_range_hint">Comma-separated pages or ranges, e.g. 1-3, 5</string>
+    <string name="split_range_error">Invalid range. Use pages between 1 and %1$d.</string>
+    <string name="split_action">Extract &amp; save</string>
+    <string name="split_success">Split PDF saved</string>
+    <string name="split_failed">Split failed: %1$s</string>
+    <string name="split_default_name">split.pdf</string>
+</resources>
