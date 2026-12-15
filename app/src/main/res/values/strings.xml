@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PurePDF</string>
+    <string name="home_title">PurePDF</string>
+    <string name="back">Back</string>
+    <string name="processing">Processing…</string>
+    <string name="tool_merge_title">Merge PDF</string>
+    <string name="tool_merge_desc">Combine multiple PDFs into one</string>
+    <string name="merge_add_files">Add PDFs</string>
+    <string name="merge_empty_hint">Pick at least two PDF files to merge. Use the arrows to reorder.</string>
+    <string name="merge_action">Merge &amp; save</string>
+    <string name="merge_move_up">Move up</string>
+    <string name="merge_move_down">Move down</string>
+    <string name="merge_remove">Remove</string>
+    <string name="merge_success">Merged PDF saved</string>
+    <string name="merge_failed">Merge failed: %1$s</string>
+    <string name="merge_default_name">merged.pdf</string>
+</resources>
